@@ -23,7 +23,9 @@ A modulation and demodulation study implemented with MATLAB and LabVIEW for both
 ## Repository contents
 
 - [`FM Communication System. Project Report.pdf`](FM%20Communication%20System.%20Project%20Report.pdf) — theory, implementation, and results
-- `Communications Theory Project.rar` — original MATLAB/LabVIEW project files
+- [`matlab/Communications_Theory_Project.m`](matlab/Communications_Theory_Project.m) — FM simulation with a 300 Hz test tone
+- [`matlab/Communications_Theory_Project_record_input.m`](matlab/Communications_Theory_Project_record_input.m) — the same workflow with a recorded voice, `matlab/myrecording.wav`
+- [`labview/`](labview) — LabVIEW project and block diagram
 
 ## Technology
 
