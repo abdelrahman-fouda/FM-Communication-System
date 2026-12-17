@@ -31,3 +31,6 @@ A modulation and demodulation study implemented with MATLAB and LabVIEW for both
 
 `MATLAB` · `LabVIEW` · `Frequency Modulation` · `Signal Processing` · `AWGN`
 
+## Team
+
+Developed with Donia Mohamed.
